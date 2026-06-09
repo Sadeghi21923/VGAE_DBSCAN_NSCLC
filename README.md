@@ -1,6 +1,6 @@
-# VGAE_HDBSCAN_NSCLC
+# VGAE_DBSCAN_NSCLC
 
-Unsupervised identification of candidate transcriptional driver genes in non-small cell lung cancer (NSCLC) using Variational Graph Autoencoders (VGAE) and HDBSCAN.
+Unsupervised identification of candidate transcriptional driver genes in non-small cell lung cancer (NSCLC) using Variational Graph Autoencoders (VGAE) and DBSCAN.
 
 # Overview
 
@@ -12,7 +12,7 @@ The proposed framework integrates:
 
 _ Gene co-expression network construction
 _ Variational Graph Autoencoder (VGAE)
-_ HDBSCAN clustering
+_ DBSCAN clustering
 _ Structural outlier detection
 _ Candidate driver gene discovery
 
@@ -21,8 +21,8 @@ _ Candidate driver gene discovery
 _ Create_gene_graph_Github.ipynb
   Construction of the gene co-expression network.
 
-_ Hdbscan_VGAE_Github.ipynb
-  VGAE training, embedding generation, HDBSCAN clustering, and candidate gene identification.
+_ dbscan_VGAE_Github.ipynb
+  VGAE training, embedding generation, DBSCAN clustering, and candidate gene identification.
 
 # Dataset
 
